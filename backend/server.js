@@ -573,7 +573,7 @@ app.post("/api/chat", async (req, res) => {
 
         // Get the model
         const model = genAI.getGenerativeModel({ 
-            model: "gemini-1.5-flash",
+            model: "gemini-3.5-flash",
             generationConfig: {
                 temperature: 0.9,
                 topK: 1,

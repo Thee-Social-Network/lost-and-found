@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: mentally-platform
+    runtime: node
+    buildCommand: npm install
+    startCommand: node backend/server.js
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: AT_API_KEY
+        sync: false
+      - key: AT_USERNAME
+        sync: false
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
